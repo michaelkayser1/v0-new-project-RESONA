@@ -11,10 +11,10 @@ export const siteConfig = {
   },
   contact: {
     email: "mike@kayser-medical.com",
-    kofi: "https://ko-fi.com/qote868413",
+    kofi: "https://ko-fi.com/michaelkayser",
   },
   social: {
-    kofiUsername: "qote868413",
+    kofiUsername: "michaelkayser",
   },
 }
 
