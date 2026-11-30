@@ -170,7 +170,7 @@ The site includes built-in analytics for:
 
 ## 🌀 Support
 
-- **Ko-fi**: [ko-fi.com/qote868413](https://ko-fi.com/qote868413)
+- **Ko-fi**: [ko-fi.com/michaelkayser](https://ko-fi.com/michaelkayser)
 - **Email**: mike@kayser-medical.com
 - **Website**: [kayser-medical.com](https://kayser-medical.com)
 
