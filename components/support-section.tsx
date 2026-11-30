@@ -29,7 +29,7 @@ export default function SupportSection() {
               </p>
 
               <div className="pt-4">
-                <Link href="https://ko-fi.com/qote868413" target="_blank" rel="noopener noreferrer">
+                <Link href="https://ko-fi.com/michaelkayser" target="_blank" rel="noopener noreferrer">
                   <Button className="bg-[#29abe0] hover:bg-[#1a8dbe] text-white px-8 py-3 rounded-md text-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center gap-2">
                     <svg
                       width="20"
@@ -45,7 +45,7 @@ export default function SupportSection() {
                 </Link>
               </div>
 
-              <p className="text-sm text-gray-500 pt-2">Ko-fi.com/qote868413</p>
+              <p className="text-sm text-gray-500 pt-2">Ko-fi.com/michaelkayser</p>
             </div>
           </CardContent>
         </Card>
