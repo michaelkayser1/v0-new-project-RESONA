@@ -51,7 +51,7 @@ export default function SupportSectionUpdated() {
             </div>
 
             <div className="mt-8">
-              <Link href="https://ko-fi.com/qote868413" target="_blank" rel="noopener noreferrer">
+              <Link href="https://ko-fi.com/michaelkayser" target="_blank" rel="noopener noreferrer">
                 <Button size="lg" className="min-h-[48px] bg-[#29abe0] text-white hover:bg-[#1a8dbe]">
                   <Heart className="mr-2 h-4 w-4" />
                   Support on Ko-fi
