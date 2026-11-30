@@ -37,7 +37,7 @@ export default function SupportSectionEnhanced() {
               </p>
 
               <div className="pt-4">
-                <Link href="https://ko-fi.com/qote868413" target="_blank" rel="noopener noreferrer">
+                <Link href="https://ko-fi.com/michaelkayser" target="_blank" rel="noopener noreferrer">
                   <Button className="bg-[#29abe0] hover:bg-[#1a8dbe] text-white px-8 py-3 rounded-md text-lg font-medium transition-all duration-300 transform hover:scale-105 flex items-center gap-2 w-full">
                     <svg
                       width="20"
@@ -54,7 +54,7 @@ export default function SupportSectionEnhanced() {
               </div>
 
               <div className="text-center space-y-2">
-                <p className="text-sm text-gray-500">Ko-fi.com/qote868413</p>
+                <p className="text-sm text-gray-500">Ko-fi.com/michaelkayser</p>
                 <p className="text-xs text-gray-400 italic">"When resonance flows, abundance follows" 🌊</p>
               </div>
             </div>
