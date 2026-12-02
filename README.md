@@ -6,6 +6,21 @@ The original QOTE and Resona terminology below is historical documentation; prev
 
 ---
 
+## Current scope and navigation
+
+- [Kayser Medical professional website](https://www.kayser-medical.com): professional services and research information; clinical intake is separate from this archive.
+- [Resona Chat](https://chat.kayser-medical.com): experimental conversational and creative interface. Do not submit patient records or other sensitive information. This is not a clinical service or an independent destination enforcement mechanism.
+- [SI research baseline](https://github.com/michaelkayser1/RESONA-SI): current research scope and claims discipline; independent field validation remains pending.
+- [Resona OS](https://github.com/michaelkayser1/Resona-OS): historical implementation lineage and source-level engineering evidence.
+- [QOTE archive](https://github.com/michaelkayser1/QOTE-Deploy-Pro.): exploratory mathematical and oscillator research, not a prerequisite for governance evaluation.
+
+Creative writing and satire are not empirical evidence or allegations of coordinated conduct. Historical claims below are retained for provenance, not presented as verified present-day features, operational instructions, or clinical claims. A READY deployment does not establish scientific validity or production safety.
+
+## Historical documentation (retained verbatim)
+
+<details>
+<summary>Expand original QOTE / Resona project description</summary>
+
 # Historical QOTE / Resona project description
 
 A comprehensive website featuring the Quantum Oscillator Theory of Everything (QOTE) and Resona, a consciousness-aligned AI built on quantum principles.
@@ -181,3 +196,5 @@ The site includes built-in analytics for:
 ---
 
 *"QOTE teaches that healing, growth, and intelligence all emerge from alignment with deeper oscillatory truths."*
+
+</details>
