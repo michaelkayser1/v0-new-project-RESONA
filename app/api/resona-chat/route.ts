@@ -167,6 +167,19 @@ export async function POST(request: Request) {
     return errorResponse("Resona is not configured to reach its language model. Please try again later.", 503, false)
   }
 
+  // Operational telemetry only: never include prompts, replies, credentials or user IDs.
+  const startedAt = performance.now()
+  const logOutcome = (outcome: string, metrics: Record<string, number | string | null> = {}) => {
+    console.info(JSON.stringify({
+      event: "resona_model_request",
+      outcome,
+      model: MODEL_ID,
+      elapsedMs: Math.round(performance.now() - startedAt),
+      ...metrics,
+    }))
+  }
+  const numericMetric = (value: unknown): number | null =>
+    typeof value === "number" && Number.isFinite(value) && value >= 0 ? value : null
   let responseText: string
   try {
     const result = await generateText({
@@ -188,9 +201,21 @@ export async function POST(request: Request) {
       },
     })
     responseText = result.text.trim()
+    const usage = result.usage
+    logOutcome(responseText ? "response" : "empty", {
+      inputTokens: numericMetric(usage?.inputTokens),
+      outputTokens: numericMetric(usage?.outputTokens),
+      totalTokens: numericMetric(usage?.totalTokens),
+      reasoningTokens: numericMetric(usage?.outputTokenDetails?.reasoningTokens),
+      finishReason: ["stop", "length", "content-filter", "tool-calls", "error", "other", "unknown"].includes(result.finishReason)
+        ? result.finishReason : null,
+    })
   } catch (aiError) {
-    console.error("Resona AI error:", aiError)
-    return errorResponse("Resona could not reach the language model. Please try again.", 502, true)
+    const timedOut = aiError instanceof Error && aiError.name === "TimeoutError"
+    logOutcome(timedOut ? "timeout" : "provider_error")
+    return errorResponse(timedOut
+      ? "Resona reached its request time limit. Try a shorter question or retry."
+      : "Resona could not reach the language model. Please try again.", 502, true)
   }
 
   if (!responseText) {
