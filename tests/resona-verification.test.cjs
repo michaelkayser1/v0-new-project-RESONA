@@ -16,7 +16,7 @@ const originalLoad = Module._load
 let lastCall
 let providerOutcome = 'ok'
 Module._load = function (id, parent, isMain) {
-  if (id === 'ai') return { generateText: async opts => { lastCall = opts; if (providerOutcome === 'error') throw new Error('Synthetic provider outage'); if (providerOutcome === 'timeout') throw new DOMException('Synthetic timeout', 'TimeoutError'); return { text: providerOutcome === 'empty' ? ' ' : 'Stub response; no live model evaluation.' } } }
+  if (id === 'ai') return { generateText: async opts => { lastCall = opts; if (providerOutcome === 'error') throw new Error('Synthetic provider outage'); if (providerOutcome === 'timeout') throw new DOMException('Synthetic timeout', 'TimeoutError'); return { text: providerOutcome === 'empty' ? ' ' : 'Stub response; no live model evaluation.', usage: { inputTokens: 100, outputTokens: 25, totalTokens: 125, outputTokenDetails: { reasoningTokens: 10 } }, finishReason: 'stop' } } }
   if (id === '@ai-sdk/openai') return { openai: { responses: model => ({ configuredModel: model, api: 'responses' }) } }
   if (id.startsWith('@/')) id = path.join(root, id.slice(2))
   return originalLoad.call(this, id, parent, isMain)
@@ -236,5 +236,35 @@ test('music archive preserves distinct versions and observed provenance without 
     assert.equal(item.provenance.observedOn, '2026-10-09')
     assert.ok(item.provenance.displayedDate)
     assert.equal('prompt' in item.provenance, false)
+  }
+})
+
+
+test('bounded telemetry reports usage and timeout without recording message content', async () => {
+  const records = []
+  const originalInfo = console.info
+  console.info = value => records.push(String(value))
+  try {
+    const response = await post({message:'private-test-marker'})
+    assert.equal(response.status, 200)
+    const event = JSON.parse(records.at(-1))
+    assert.equal(event.event, 'resona_model_request')
+    assert.equal(event.outcome, 'response')
+    assert.equal(event.inputTokens, 100)
+    assert.equal(event.outputTokens, 25)
+    assert.equal(event.totalTokens, 125)
+    assert.equal(event.reasoningTokens, 10)
+    assert.equal(event.finishReason, 'stop')
+    assert.ok(event.elapsedMs >= 0)
+    assert.doesNotMatch(records.join(' '), /private-test-marker|Stub response/)
+    providerOutcome = 'timeout'
+    const timeout = await post({message:'private-timeout-marker'})
+    assert.equal(timeout.status, 502)
+    assert.match((await timeout.json()).error, /time limit/)
+    assert.equal(JSON.parse(records.at(-1)).outcome, 'timeout')
+    assert.doesNotMatch(records.join(' '), /private-timeout-marker/)
+  } finally {
+    console.info = originalInfo
+    providerOutcome = 'ok'
   }
 })
