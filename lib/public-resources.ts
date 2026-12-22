@@ -80,7 +80,7 @@ export function allPublicResources(optionalNotebookUrl?: string): PublicResource
 }
 
 // Distinct song IDs preserve versions even when their titles match.
-export const sharedMusic: PublicResource[] = sunoCatalog.tracks.map(track => ({
+export const sharedMusic: PublicResource[] = sunoCatalog.tracks.filter(track => track.visibility === "public").map(track => ({
   id: `suno-${track.id}`,
   title: track.title,
   category: "Music",
