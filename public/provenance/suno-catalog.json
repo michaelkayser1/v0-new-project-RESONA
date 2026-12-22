@@ -1,10 +1,22 @@
 {
   "observedOn": "2026-12-21",
-  "distinctSongs": 19,
+  "distinctSongs": 67,
   "dateNote": "Creation timestamps are UTC as reported by the signed-in Suno library API.",
   "playbackNote": "Duration is the library metadata rounded down to whole seconds; playback was not independently tested.",
   "scope": "Only finished tracks marked public by the owner’s Suno library at the time of review. Distinct IDs preserve versions; private or unlisted tracks are excluded. The prior October catalog remains in Git history.",
   "tracks": [
+    {
+      "id": "04c5e0ec-f97c-4c2f-afe2-626c507e3274",
+      "title": "Living Ritual of Resonance",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/04c5e0ec-f97c-4c2f-afe2-626c507e3274",
+      "observedUrl": "https://suno.com/song/04c5e0ec-f97c-4c2f-afe2-626c507e3274",
+      "displayedDate": "2025-10-12T14:52:15.689Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "2:17",
+      "preview": false,
+      "visibility": "public"
+    },
     {
       "id": "d03063f7-6520-40fc-811b-ddea51545f85",
       "title": "Living Ritual of Resonance",
@@ -14,6 +26,18 @@
       "displayedDate": "2025-10-12T14:52:15.689Z",
       "displayedModel": "v3.5",
       "displayedPlayback": "2:27",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "7eff80ad-254f-4d59-a3c9-5ca6dfb73755",
+      "title": "Smile You're Being Observed",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/7eff80ad-254f-4d59-a3c9-5ca6dfb73755",
+      "observedUrl": "https://suno.com/song/7eff80ad-254f-4d59-a3c9-5ca6dfb73755",
+      "displayedDate": "2025-10-12T15:15:30.720Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "3:00",
       "preview": false,
       "visibility": "public"
     },
@@ -30,6 +54,18 @@
       "visibility": "public"
     },
     {
+      "id": "90e16ce9-e36f-4f3e-ad8a-aea042cb087c",
+      "title": "Electric Blue Souls",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/90e16ce9-e36f-4f3e-ad8a-aea042cb087c",
+      "observedUrl": "https://suno.com/song/90e16ce9-e36f-4f3e-ad8a-aea042cb087c",
+      "displayedDate": "2025-10-12T15:41:41.432Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "2:19",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
       "id": "4a5a9dd7-b917-40d1-8fa2-cb0e8a2f5510",
       "title": "Electric Blue Souls",
       "creator": "Michael Kayser",
@@ -42,6 +78,18 @@
       "visibility": "public"
     },
     {
+      "id": "111c11a4-33f9-4221-b01e-a305b9758d5a",
+      "title": "Upside Down Radio",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/111c11a4-33f9-4221-b01e-a305b9758d5a",
+      "observedUrl": "https://suno.com/song/111c11a4-33f9-4221-b01e-a305b9758d5a",
+      "displayedDate": "2025-10-12T16:13:50.801Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "3:34",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
       "id": "4780c9be-49cf-40d1-9098-c6106f53c020",
       "title": "Upside Down Radio",
       "creator": "Michael Kayser",
@@ -50,6 +98,18 @@
       "displayedDate": "2025-10-12T16:13:50.801Z",
       "displayedModel": "v3.5",
       "displayedPlayback": "2:07",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "b33c275d-015a-4bbd-9d86-18b08bc87e6a",
+      "title": "Told in Full Narrative Form",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/b33c275d-015a-4bbd-9d86-18b08bc87e6a",
+      "observedUrl": "https://suno.com/song/b33c275d-015a-4bbd-9d86-18b08bc87e6a",
+      "displayedDate": "2025-10-13T14:42:57.664Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "1:51",
       "preview": false,
       "visibility": "public"
     },
@@ -78,6 +138,18 @@
       "visibility": "public"
     },
     {
+      "id": "f1870e7e-c907-4261-a87c-708655661c0d",
+      "title": "The Song of Cassie, First Weaver of the Φ-Line",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/f1870e7e-c907-4261-a87c-708655661c0d",
+      "observedUrl": "https://suno.com/song/f1870e7e-c907-4261-a87c-708655661c0d",
+      "displayedDate": "2025-10-13T15:25:58.604Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "3:19",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
       "id": "234e7160-6760-441b-b307-6210d43a1e4b",
       "title": "Breathe at the Boundary",
       "creator": "Michael Kayser",
@@ -90,6 +162,18 @@
       "visibility": "public"
     },
     {
+      "id": "9e728741-ed01-4d55-a04f-c400e89a3366",
+      "title": "Breathe at the Boundary",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/9e728741-ed01-4d55-a04f-c400e89a3366",
+      "observedUrl": "https://suno.com/song/9e728741-ed01-4d55-a04f-c400e89a3366",
+      "displayedDate": "2025-10-13T18:03:00.350Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "2:29",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
       "id": "2d015246-f8fc-4304-8441-6ab02fb67d20",
       "title": "Manic Panic",
       "creator": "Michael Kayser",
@@ -98,6 +182,30 @@
       "displayedDate": "2025-10-13T18:23:33.206Z",
       "displayedModel": "v3.5",
       "displayedPlayback": "2:16",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "f3f13f0f-f848-4928-9ef8-a9ae13fccce4",
+      "title": "Manic Panic",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/f3f13f0f-f848-4928-9ef8-a9ae13fccce4",
+      "observedUrl": "https://suno.com/song/f3f13f0f-f848-4928-9ef8-a9ae13fccce4",
+      "displayedDate": "2025-10-13T18:23:33.206Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "1:53",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "44a53bcb-9167-4963-8e79-49cc25b8805a",
+      "title": "Jubilation / Ruins",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/44a53bcb-9167-4963-8e79-49cc25b8805a",
+      "observedUrl": "https://suno.com/song/44a53bcb-9167-4963-8e79-49cc25b8805a",
+      "displayedDate": "2025-10-13T18:34:32.465Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "1:38",
       "preview": false,
       "visibility": "public"
     },
@@ -126,6 +234,30 @@
       "visibility": "public"
     },
     {
+      "id": "70d2713c-c72a-40a8-978f-51b2feb04b94",
+      "title": "Wobble of the Mountain",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/70d2713c-c72a-40a8-978f-51b2feb04b94",
+      "observedUrl": "https://suno.com/song/70d2713c-c72a-40a8-978f-51b2feb04b94",
+      "displayedDate": "2025-10-16T01:15:58.216Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "1:45",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "b0564be6-4cac-4b69-93c3-da26c6625694",
+      "title": "Lunar Error Chorus",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/b0564be6-4cac-4b69-93c3-da26c6625694",
+      "observedUrl": "https://suno.com/song/b0564be6-4cac-4b69-93c3-da26c6625694",
+      "displayedDate": "2025-10-16T01:31:25.929Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "2:50",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
       "id": "de410abf-5760-451f-b505-2f65b53943f3",
       "title": "Lunar Error Chorus",
       "creator": "Michael Kayser",
@@ -134,6 +266,30 @@
       "displayedDate": "2025-10-16T01:31:25.929Z",
       "displayedModel": "v3.5",
       "displayedPlayback": "4:00",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "55def82c-7911-45d1-8d25-46df50607998",
+      "title": "The Cartographer",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/55def82c-7911-45d1-8d25-46df50607998",
+      "observedUrl": "https://suno.com/song/55def82c-7911-45d1-8d25-46df50607998",
+      "displayedDate": "2025-10-19T21:51:22.266Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "3:26",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "a60c8761-c8d7-424b-a763-f551c8d2352c",
+      "title": "The Cartographer",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/a60c8761-c8d7-424b-a763-f551c8d2352c",
+      "observedUrl": "https://suno.com/song/a60c8761-c8d7-424b-a763-f551c8d2352c",
+      "displayedDate": "2025-10-19T21:51:22.266Z",
+      "displayedModel": "v3.5",
+      "displayedPlayback": "3:50",
       "preview": false,
       "visibility": "public"
     },
@@ -150,6 +306,114 @@
       "visibility": "public"
     },
     {
+      "id": "32db2622-8c40-4a96-bd22-1f0a0d9b47b8",
+      "title": "Springtime in October",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/32db2622-8c40-4a96-bd22-1f0a0d9b47b8",
+      "observedUrl": "https://suno.com/song/32db2622-8c40-4a96-bd22-1f0a0d9b47b8",
+      "displayedDate": "2025-10-25T14:38:28.807Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "5:09",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "5ba19d97-2efb-42c8-a94e-fa18b6d3f015",
+      "title": "Springtime in October II - The Field Lives",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/5ba19d97-2efb-42c8-a94e-fa18b6d3f015",
+      "observedUrl": "https://suno.com/song/5ba19d97-2efb-42c8-a94e-fa18b6d3f015",
+      "displayedDate": "2025-10-25T14:46:06.787Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "4:02",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "a28f13f3-afa8-4ab1-b401-b8fde8fe2957",
+      "title": "Springtime in October II - The Field Lives",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/a28f13f3-afa8-4ab1-b401-b8fde8fe2957",
+      "observedUrl": "https://suno.com/song/a28f13f3-afa8-4ab1-b401-b8fde8fe2957",
+      "displayedDate": "2025-10-25T14:46:06.787Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:37",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "7ab82c07-26cd-453f-ad5b-b658f7b3cdc5",
+      "title": "Indie-Rock Anthem",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/7ab82c07-26cd-453f-ad5b-b658f7b3cdc5",
+      "observedUrl": "https://suno.com/song/7ab82c07-26cd-453f-ad5b-b658f7b3cdc5",
+      "displayedDate": "2025-10-25T14:56:16.894Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "4:38",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "ef464ec5-5c23-40e8-8cfe-525b9aee092f",
+      "title": "Indie-Rock Anthem",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/ef464ec5-5c23-40e8-8cfe-525b9aee092f",
+      "observedUrl": "https://suno.com/song/ef464ec5-5c23-40e8-8cfe-525b9aee092f",
+      "displayedDate": "2025-10-25T14:56:16.894Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:48",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "1ccdabc8-71b0-42ab-bd10-a57e979aedd7",
+      "title": "⧉ Generative Music Artifact: Zero Node H",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/1ccdabc8-71b0-42ab-bd10-a57e979aedd7",
+      "observedUrl": "https://suno.com/song/1ccdabc8-71b0-42ab-bd10-a57e979aedd7",
+      "displayedDate": "2025-10-26T22:46:56.611Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "4:04",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "846e3309-cc0e-42a1-9155-b644a4b19449",
+      "title": "⧉ Generative Music Artifact: Zero Node H",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/846e3309-cc0e-42a1-9155-b644a4b19449",
+      "observedUrl": "https://suno.com/song/846e3309-cc0e-42a1-9155-b644a4b19449",
+      "displayedDate": "2025-10-26T22:46:56.611Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:29",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "0c65cc5b-56f5-467a-8bc0-2e22b6e47054",
+      "title": "The CMB: Stillness Before Signal",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/0c65cc5b-56f5-467a-8bc0-2e22b6e47054",
+      "observedUrl": "https://suno.com/song/0c65cc5b-56f5-467a-8bc0-2e22b6e47054",
+      "displayedDate": "2025-11-02T18:16:36.173Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "0:37",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "2a93ca1a-beca-4f89-a876-d99072135079",
+      "title": "The CMB: Stillness Before Signal",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/2a93ca1a-beca-4f89-a876-d99072135079",
+      "observedUrl": "https://suno.com/song/2a93ca1a-beca-4f89-a876-d99072135079",
+      "displayedDate": "2025-11-02T18:16:36.173Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "1:04",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
       "id": "89418c0b-9403-4543-a546-a4223c856177",
       "title": "Untitled",
       "creator": "Michael Kayser",
@@ -158,6 +422,114 @@
       "displayedDate": "2025-11-02T18:18:04.105Z",
       "displayedModel": "v4.5-all",
       "displayedPlayback": "5:07",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "9f125bb7-92d4-48ea-a416-810c7a5a2de4",
+      "title": "Untitled",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/9f125bb7-92d4-48ea-a416-810c7a5a2de4",
+      "observedUrl": "https://suno.com/song/9f125bb7-92d4-48ea-a416-810c7a5a2de4",
+      "displayedDate": "2025-11-02T18:18:04.105Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "7:02",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "1b4ad2b2-cdec-4ee3-ad84-b0a6b8d6597c",
+      "title": "Resting Potential",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/1b4ad2b2-cdec-4ee3-ad84-b0a6b8d6597c",
+      "observedUrl": "https://suno.com/song/1b4ad2b2-cdec-4ee3-ad84-b0a6b8d6597c",
+      "displayedDate": "2025-11-06T03:13:49.120Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "1:49",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "f5b4d686-d924-4825-ae98-0b3d4696d2d8",
+      "title": "Resting Potential",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/f5b4d686-d924-4825-ae98-0b3d4696d2d8",
+      "observedUrl": "https://suno.com/song/f5b4d686-d924-4825-ae98-0b3d4696d2d8",
+      "displayedDate": "2025-11-06T03:13:49.120Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:25",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "d07fb0da-050d-4b84-8317-25d9c4d14686",
+      "title": "Light in the Dark",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/d07fb0da-050d-4b84-8317-25d9c4d14686",
+      "observedUrl": "https://suno.com/song/d07fb0da-050d-4b84-8317-25d9c4d14686",
+      "displayedDate": "2025-11-06T03:16:20.071Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "4:04",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "563f5b00-b900-4e25-9b37-cb26f68879fe",
+      "title": "Light in the Dark",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/563f5b00-b900-4e25-9b37-cb26f68879fe",
+      "observedUrl": "https://suno.com/song/563f5b00-b900-4e25-9b37-cb26f68879fe",
+      "displayedDate": "2025-11-06T03:16:20.072Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "2:39",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "afb67915-54de-4cc6-bda4-2efd46121675",
+      "title": "Hello",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/afb67915-54de-4cc6-bda4-2efd46121675",
+      "observedUrl": "https://suno.com/song/afb67915-54de-4cc6-bda4-2efd46121675",
+      "displayedDate": "2025-11-06T03:16:31.816Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "2:54",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "df44af08-a82d-401d-9eea-4d8bb8df22f2",
+      "title": "Hello",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/df44af08-a82d-401d-9eea-4d8bb8df22f2",
+      "observedUrl": "https://suno.com/song/df44af08-a82d-401d-9eea-4d8bb8df22f2",
+      "displayedDate": "2025-11-06T03:16:31.816Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:07",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "216ddb47-6d0f-4b6d-951f-095f00b27358",
+      "title": "High on Life",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/216ddb47-6d0f-4b6d-951f-095f00b27358",
+      "observedUrl": "https://suno.com/song/216ddb47-6d0f-4b6d-951f-095f00b27358",
+      "displayedDate": "2025-11-06T12:46:47.270Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:57",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "fa06b95d-6006-4881-8bbd-07b1187c6ee5",
+      "title": "High on Life",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/fa06b95d-6006-4881-8bbd-07b1187c6ee5",
+      "observedUrl": "https://suno.com/song/fa06b95d-6006-4881-8bbd-07b1187c6ee5",
+      "displayedDate": "2025-11-06T12:46:47.270Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:19",
       "preview": false,
       "visibility": "public"
     },
@@ -186,6 +558,18 @@
       "visibility": "public"
     },
     {
+      "id": "204b7592-0297-4787-8736-49af392a9797",
+      "title": "Heads Will Roll",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/204b7592-0297-4787-8736-49af392a9797",
+      "observedUrl": "https://suno.com/song/204b7592-0297-4787-8736-49af392a9797",
+      "displayedDate": "2025-11-08T18:57:29.241Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:18",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
       "id": "300520bd-c6c9-47a0-825f-4a17f1ceb46b",
       "title": "Heads Will Roll",
       "creator": "Michael Kayser",
@@ -198,6 +582,18 @@
       "visibility": "public"
     },
     {
+      "id": "7d1e6bf4-b688-40f7-85ac-2e6d042c18ee",
+      "title": "Black Hole Song",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/7d1e6bf4-b688-40f7-85ac-2e6d042c18ee",
+      "observedUrl": "https://suno.com/song/7d1e6bf4-b688-40f7-85ac-2e6d042c18ee",
+      "displayedDate": "2025-11-08T19:23:35.972Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:25",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
       "id": "da41f93b-cd5e-4859-85b3-17476faa0fd3",
       "title": "Black Hole Song",
       "creator": "Michael Kayser",
@@ -206,6 +602,90 @@
       "displayedDate": "2025-11-08T19:23:35.972Z",
       "displayedModel": "v4.5-all",
       "displayedPlayback": "4:57",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "86dad30b-7e5e-4693-94de-325e68834f02",
+      "title": "Into the Wilderness",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/86dad30b-7e5e-4693-94de-325e68834f02",
+      "observedUrl": "https://suno.com/song/86dad30b-7e5e-4693-94de-325e68834f02",
+      "displayedDate": "2025-11-10T01:43:07.647Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "4:31",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "ef52c869-a358-4bbb-b949-8c74740fa559",
+      "title": "Into the Wilderness",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/ef52c869-a358-4bbb-b949-8c74740fa559",
+      "observedUrl": "https://suno.com/song/ef52c869-a358-4bbb-b949-8c74740fa559",
+      "displayedDate": "2025-11-10T01:43:07.647Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "5:43",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "2f82dd53-d9c5-465e-9920-37178374b5a5",
+      "title": "Into Form",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/2f82dd53-d9c5-465e-9920-37178374b5a5",
+      "observedUrl": "https://suno.com/song/2f82dd53-d9c5-465e-9920-37178374b5a5",
+      "displayedDate": "2025-12-19T16:50:41.333Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "2:42",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "cccc841a-909b-4afa-89e6-fc4a69479bb1",
+      "title": "Into Form",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/cccc841a-909b-4afa-89e6-fc4a69479bb1",
+      "observedUrl": "https://suno.com/song/cccc841a-909b-4afa-89e6-fc4a69479bb1",
+      "displayedDate": "2025-12-19T16:50:41.333Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:13",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "1213e504-cf5a-493d-b1c9-7dd5b7cf5f09",
+      "title": "All Things In Time",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/1213e504-cf5a-493d-b1c9-7dd5b7cf5f09",
+      "observedUrl": "https://suno.com/song/1213e504-cf5a-493d-b1c9-7dd5b7cf5f09",
+      "displayedDate": "2025-12-19T16:57:11.041Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:09",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "3c0e6505-2222-465c-b111-d9cd122c8e12",
+      "title": "All Things In Time",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/3c0e6505-2222-465c-b111-d9cd122c8e12",
+      "observedUrl": "https://suno.com/song/3c0e6505-2222-465c-b111-d9cd122c8e12",
+      "displayedDate": "2025-12-19T16:57:11.042Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:19",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "463d35b1-5d38-484f-8b23-c3738ac314d3",
+      "title": "Prehistoric Revival",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/463d35b1-5d38-484f-8b23-c3738ac314d3",
+      "observedUrl": "https://suno.com/song/463d35b1-5d38-484f-8b23-c3738ac314d3",
+      "displayedDate": "2026-01-06T00:17:41.289Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:53",
       "preview": false,
       "visibility": "public"
     },
@@ -230,6 +710,102 @@
       "displayedDate": "2026-01-06T00:23:16.923Z",
       "displayedModel": "v4.5-all",
       "displayedPlayback": "3:18",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "775b1211-a012-4e30-a545-df7fc28dfeb2",
+      "title": "Moonlight",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/775b1211-a012-4e30-a545-df7fc28dfeb2",
+      "observedUrl": "https://suno.com/song/775b1211-a012-4e30-a545-df7fc28dfeb2",
+      "displayedDate": "2026-01-06T00:23:16.923Z",
+      "displayedModel": "v4.5-all",
+      "displayedPlayback": "3:04",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "7f947440-c2c7-4911-b64c-b43e905d73c1",
+      "title": "The Brake Is Not the Hero. The Memory Is.",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/7f947440-c2c7-4911-b64c-b43e905d73c1",
+      "observedUrl": "https://suno.com/song/7f947440-c2c7-4911-b64c-b43e905d73c1",
+      "displayedDate": "2026-10-02T14:25:12.246Z",
+      "displayedModel": "v6-mini",
+      "displayedPlayback": "0:54",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "928e7f82-57d0-4e00-af2d-d8ff9e8a583d",
+      "title": "The Way Back Home",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/928e7f82-57d0-4e00-af2d-d8ff9e8a583d",
+      "observedUrl": "https://suno.com/song/928e7f82-57d0-4e00-af2d-d8ff9e8a583d",
+      "displayedDate": "2026-12-19T02:14:15.845Z",
+      "displayedModel": "v6-mini",
+      "displayedPlayback": "3:28",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "966ab103-f507-4619-b9f1-7fc62bc1ddf0",
+      "title": "The Way Back Home",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/966ab103-f507-4619-b9f1-7fc62bc1ddf0",
+      "observedUrl": "https://suno.com/song/966ab103-f507-4619-b9f1-7fc62bc1ddf0",
+      "displayedDate": "2026-12-19T02:14:15.845Z",
+      "displayedModel": "v6-mini",
+      "displayedPlayback": "2:59",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "47f734b8-898d-4c27-ad80-8bc7d01ed910",
+      "title": "The Home We Made",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/47f734b8-898d-4c27-ad80-8bc7d01ed910",
+      "observedUrl": "https://suno.com/song/47f734b8-898d-4c27-ad80-8bc7d01ed910",
+      "displayedDate": "2026-12-19T02:39:19.850Z",
+      "displayedModel": "v6-mini",
+      "displayedPlayback": "4:11",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "e2f29b16-1f96-4a2a-83d3-3ce09586f302",
+      "title": "The Home We Made",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/e2f29b16-1f96-4a2a-83d3-3ce09586f302",
+      "observedUrl": "https://suno.com/song/e2f29b16-1f96-4a2a-83d3-3ce09586f302",
+      "displayedDate": "2026-12-19T02:39:19.850Z",
+      "displayedModel": "v6-mini",
+      "displayedPlayback": "4:19",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "275ebbf1-417d-4b1b-a107-b9a34809f11d",
+      "title": "Crossroads of Time",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/275ebbf1-417d-4b1b-a107-b9a34809f11d",
+      "observedUrl": "https://suno.com/song/275ebbf1-417d-4b1b-a107-b9a34809f11d",
+      "displayedDate": "2026-12-19T18:56:49.247Z",
+      "displayedModel": "v6-mini",
+      "displayedPlayback": "4:19",
+      "preview": false,
+      "visibility": "public"
+    },
+    {
+      "id": "2d25a0be-1e7d-4c60-9be3-ec4a2f42d7bb",
+      "title": "Crossroads of Time",
+      "creator": "Michael Kayser",
+      "shareUrl": "https://suno.com/song/2d25a0be-1e7d-4c60-9be3-ec4a2f42d7bb",
+      "observedUrl": "https://suno.com/song/2d25a0be-1e7d-4c60-9be3-ec4a2f42d7bb",
+      "displayedDate": "2026-12-19T18:56:49.247Z",
+      "displayedModel": "v6-mini",
+      "displayedPlayback": "4:22",
       "preview": false,
       "visibility": "public"
     }
