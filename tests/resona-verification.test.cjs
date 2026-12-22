@@ -223,7 +223,7 @@ test('music archive contains only public, distinct versions with observed proven
   const { sharedMusic, allPublicResources, filterResources } = require('../lib/public-resources.ts')
   const catalog = require('../public/provenance/suno-catalog.json')
   assert.equal(catalog.observedOn, '2026-12-21')
-  assert.equal(catalog.distinctSongs, 19)
+  assert.equal(catalog.distinctSongs, 67)
   assert.equal(sharedMusic.length, catalog.distinctSongs)
   assert.equal(new Set(sharedMusic.map(item => item.id)).size, catalog.distinctSongs)
   assert.equal(new Set(sharedMusic.map(item => item.href)).size, catalog.distinctSongs)
